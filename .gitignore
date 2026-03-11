@@ -1,0 +1,46 @@
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+publish/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# User-specific / secrets (API keys etc.)
+*.rsuser
+local.setting.json
+local.settings.json
+appsettings.*.json
+!appsettings.json
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# AWS Lambda
+*.zip
+.aws-sam/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test / coverage
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+coverage*.json
+*.lcov
